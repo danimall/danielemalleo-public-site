@@ -9,8 +9,12 @@ The site is intentionally static and can be published by any hosting service tha
 - `index.html` — professional profile
 - `patents.html` — patent and invention-family portfolio
 - `Daniele_Malleo_Resume_Jul2026.pdf` — downloadable résumé
+- `site.css` — shared styles for both pages, including the light and dark themes
+- `site.js` — theme toggle and mobile menu (the pages still work without JavaScript)
 
-The profile and patent pages use externally hosted IBM Plex fonts and otherwise require no build process or runtime dependencies.
+The pages use externally hosted IBM Plex and Newsreader fonts and otherwise require no build process or runtime dependencies.
+
+When you change `site.css` or `site.js`, update the `?v=` value on their links in both pages so returning visitors get the new version instead of a cached copy.
 
 ## Search-engine discovery
 
